@@ -23,10 +23,16 @@ I enjoy solving challenging problems, learning continuously, and improving my de
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Elysia-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Elysia-4338CA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/%20-6366F1?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Admin%20Dashboards-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Authentication-3730A3?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Admin%20Dashboards-818CF8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/E--Commerce-4F46E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Responsive%20Design-7C7CFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database%20Design-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/API%20Integration-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Clean%20Code-3730A3?style=for-the-badge" />
 </p>
 
 ---
