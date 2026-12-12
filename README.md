@@ -44,7 +44,7 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 
 ---
 
-## 🎯 Currently
+## Currently
 
 <p align="center">
   <img src="https://img.shields.io/badge/Building-CLOTHE%20E--commerce%20Platform-6366F1?style=for-the-badge&labelColor=0F172A" />
