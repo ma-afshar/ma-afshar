@@ -18,17 +18,17 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bun,nodejs,postgres,prisma,html,css,git,github&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Elysia-4F46E5?style=for-the-badge&labelColor=0F172A" />
-  <img src="https://img.shields.io/badge/Vite-8B5CF6?style=for-the-badge&logo=vite&logoColor=white&labelColor=0F172A" />
-  <img src="https://img.shields.io/badge/REST%20APIs-06B6D4?style=for-the-badge&labelColor=0F172A" />
-  <img src="https://img.shields.io/badge/Admin%20Dashboards-22D3EE?style=for-the-badge&labelColor=0F172A" />
+  <img src="https://img.shields.io/badge/Elysia-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%20-6366F1?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20APIs-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Admin%20Dashboards-6366F1?style=for-the-badge" />
 </p>
 
 ---
