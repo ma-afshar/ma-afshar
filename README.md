@@ -14,9 +14,9 @@
 
 ## About Me
 
-Full stack developer focused on building fast, scalable and user-friendly web applications. I work across the entire stack, from designing database schemas and REST APIs with Bun, Elysia, Prisma and PostgreSQL to crafting responsive interfaces with React, TypeScript and Tailwind CSS.
+Full stack developer who turns ideas into polished, reliable web products, from the database to the user interface. I focus on clean code, clear communication and delivering work that businesses and their users can depend on.
 
-I value clean architecture, maintainable code and attention to detail, and I enjoy turning ideas into reliable, production-ready products.
+I'm comfortable collaborating remotely with international teams and clients: proactive, deadline-driven and detail-oriented. My core tools are React, TypeScript and PostgreSQL.
 
 ---
 
