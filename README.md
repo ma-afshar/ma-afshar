@@ -21,7 +21,7 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,bun,postgres,prisma,git,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,bun,postgres,prisma,git,ubuntu&theme=dark" />
 </p>
 
 <p align="center">
