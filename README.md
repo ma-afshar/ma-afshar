@@ -16,7 +16,7 @@
 
 Full stack developer who turns ideas into polished, reliable web products, from the database to the user interface. I focus on clean code, clear communication and delivering work that businesses and their users can depend on.
 
-I'm comfortable collaborating remotely with international teams and clients: proactive, deadline-driven and detail-oriented. My core tools are React, TypeScript and PostgreSQL.
+I thrive on distributed teams where clear communication and ownership make the difference, and I'm happy to partner with clients worldwide. Day to day, I build with React, TypeScript and PostgreSQL.
 
 ---
 
