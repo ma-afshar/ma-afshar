@@ -41,6 +41,7 @@ I enjoy solving challenging problems, learning continuously, and improving my de
 
 <p align="center">
   <img src="https://img.shields.io/badge/Building-Full%20Stack%20Apps-6366F1?style=for-the-badge&labelColor=0F172A" />
+<br>
   <img src="https://img.shields.io/badge/Exploring-Next.js%20Server%20Components%20%26%20Architecture-6366F1?style=for-the-badge&labelColor=0F172A" />
 </p>
 
