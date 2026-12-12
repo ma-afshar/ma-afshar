@@ -49,7 +49,7 @@ I enjoy solving challenging problems, learning continuously, and improving my de
 
 ## Let's Connect
 
-<p align="center"><a href="https://www.linkedin.com/in/mohammadali-afsharnia/"><img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:afsharnia.ma@gmail.com"><img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/mohammadali-afsharnia/"><img src="https://img.shields.io/badge/in%2Fmohammadali--afsharnia-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><br><a href="mailto:afsharnia.ma@gmail.com"><img src="https://img.shields.io/badge/afsharnia.ma%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=120&section=footer" />
