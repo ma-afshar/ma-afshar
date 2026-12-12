@@ -33,17 +33,6 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**CLOTHE**](https://github.com/ma-afshar/CLOTHE) | Online clothing store with a customer storefront and a full admin panel (products, orders, status rules) | React 19, Vite, Tailwind 4, TypeScript, Bun, Elysia, Prisma, PostgreSQL |
-| [**Note Pro**](https://github.com/ma-afshar/note) | Fast, dependency-free notes app: live search, tags, pinning, Markdown preview, dark mode | HTML, CSS, JavaScript |
-| [**Weather App**](https://github.com/ma-afshar/weather-app) | City weather search with day/night themes | React, Tailwind, OpenWeather API |
-| [**Lexus**](https://ma-afshar.github.io/Lexus/) | Responsive showcase site with carousel and animations | HTML, CSS, JavaScript |
-
----
-
 ## Currently
 
 <p align="center">
