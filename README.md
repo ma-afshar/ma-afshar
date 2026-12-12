@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:4F46E5,100:06B6D4&height=230&section=header&text=Mohammad%20Ali%20Afsharnia&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Developer&descSize=20&descAlignY=68" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=220&section=header&text=Mohammad%20Ali%20Afsharnia&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58" />
 </p>
 
 <p align="center">
