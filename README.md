@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+modern+web+applications;React+%7C+TypeScript+%7C+Next.js;Bun+%7C+Elysia+%7C+Prisma+%7C+PostgreSQL;From+database+to+pixel" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2600&pause=900&color=6366F1&center=true&vCenter=true&width=760&lines=Building+modern+web+applications;React+%7C+TypeScript+%7C+Next.js;Bun+%7C+Elysia+%7C+Prisma+%7C+PostgreSQL;From+database+to+pixel" />
 </p>
 
 ---
