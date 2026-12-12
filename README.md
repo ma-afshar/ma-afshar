@@ -14,9 +14,9 @@
 
 ## About Me
 
-Full stack developer who turns ideas into polished, reliable web products, from the database to the user interface. I focus on clean code, clear communication and delivering work that businesses and their users can depend on.
+Full Stack Developer with practical experience building modern web applications from concept to deployment. Passionate about creating clean, maintainable, and efficient software with a strong focus on user experience and code quality.
 
-I thrive on distributed teams where clear communication and ownership make the difference, and I'm happy to partner with clients worldwide. Day to day, I build with React, TypeScript and PostgreSQL.
+I enjoy solving challenging problems, learning continuously, and improving my development skills. I value collaboration, attention to detail, and writing reliable software that delivers real value to users. My goal is to contribute to impactful projects while growing as a software engineer.
 
 ---
 
