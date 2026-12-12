@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+modern+web+applications;React+%7C+TypeScript+%7C+Next.js;Bun+%7C+Elysia+%7C+Prisma+%7C+PostgreSQL;From+database+to+pixel" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20work-22D3EE?style=for-the-badge&labelColor=0F172A" />
-</p>
-
 ---
 
 ## About Me
