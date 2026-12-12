@@ -57,10 +57,10 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammadali-afsharnia/">
-    <img src="https://img.shields.io/badge/LinkedIn-Mohammad%20Ali-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" />
+    <img src="https://img.shields.io/badge/LinkedIn-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" />
   </a>
   <a href="mailto:afsharnia.ma@gmail.com">
-    <img src="https://img.shields.io/badge/Email-afsharnia.ma%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" />
+    <img src="https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" />
   </a>
 </p>
 
