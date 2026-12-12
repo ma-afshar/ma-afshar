@@ -47,7 +47,7 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 ## Currently
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Building-CLOTHE%20E--commerce%20Platform-6366F1?style=for-the-badge&labelColor=0F172A" />
+  <img src="https://img.shields.io/badge/Building-Full%20Stack%20Apps-6366F1?style=for-the-badge&labelColor=0F172A" />
   <img src="https://img.shields.io/badge/Exploring-Next.js%2C%20Type--Safe%20APIs%20%26%20Auth-06B6D4?style=for-the-badge&labelColor=0F172A" />
 </p>
 
