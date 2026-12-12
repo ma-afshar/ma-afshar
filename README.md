@@ -60,7 +60,7 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
     <img src="https://img.shields.io/badge/LinkedIn-0891B2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:afsharnia.ma@gmail.com">
-    <img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
