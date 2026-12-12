@@ -57,9 +57,6 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
 ## Let's Connect
 
 <p align="center">
-  <a href="https://github.com/ma-afshar">
-    <img src="https://img.shields.io/badge/GitHub-ma--afshar-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" />
-  </a>
   <a href="https://www.linkedin.com/in/mohammadali-afsharnia/">
     <img src="https://img.shields.io/badge/LinkedIn-Mohammad%20Ali-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" />
   </a>
