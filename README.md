@@ -60,6 +60,12 @@ I'm a full stack developer who enjoys taking an idea all the way from the databa
   <a href="https://github.com/ma-afshar">
     <img src="https://img.shields.io/badge/GitHub-ma--afshar-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" />
   </a>
+  <a href="https://www.linkedin.com/in/mohammadali-afsharnia/">
+    <img src="https://img.shields.io/badge/LinkedIn-Mohammad%20Ali-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" />
+  </a>
+  <a href="mailto:afsharnia.ma@gmail.com">
+    <img src="https://img.shields.io/badge/Email-afsharnia.ma%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" />
+  </a>
 </p>
 
 <p align="center">
